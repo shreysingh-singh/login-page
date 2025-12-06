@@ -1,0 +1,234 @@
+/* Import Goggle Fonts  */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins" , sans-serif;
+    color: #000;
+}
+a{
+    text-decoration: none;
+}
+.header{
+    position: fixed;
+    height: 80px;
+    width: 100%;
+    z-index: 100;
+    padding: 0px 20px;
+}
+.nav{
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+.nav,
+.nav_items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+.nav_link,
+.nav_logo,
+.button{
+    color: #fff;
+}
+.nav_logo{
+    font-size: 25px;
+}
+.nav_items{
+    column-gap: 24px;
+}
+.nav_link{
+    font-weight: 300;
+
+}
+.nav_link:hover{
+    color: #d9d9d9;
+}
+.button{
+    padding: 6px 24px;
+    color: #fff;
+    border: 2px solid #fff;
+    background-color: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
+}
+.button:hover{
+    transform: scale(1.06);
+}
+/* Home */
+.home{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-image: url('./img/andras-vas-Bd7gNnWJBkU-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.home::before{
+    contain: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 100;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.5s ease-out;
+}
+.home.show::before{
+    opacity: 1;
+    pointer-events: auto;
+
+}
+.form_container{
+    position: absolute;
+    max-width: 320px;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%) scale(1.2);
+    z-index: 101;
+    background-color: #fff;
+    box-shadow: 2px solid #000;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s ease-out;
+}
+.home.show .form_container{
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50% , -50%) scale(1);
+}
+.form_closer{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #0b0217;
+    opacity: 0.7;
+}
+.form_container h2{
+    color: #0b0217;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+}
+.input_box{
+    position: relative;
+    margin-top: 30px;
+    height: 40px;
+    width: 100%;
+}
+.input_box input{
+    height: 100%;
+    width: 100%;
+    padding: 0 30px;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #ccc;
+    transition: all 0.3s ease;
+}
+.input_box input:focus{
+    border-color: #7d2ae8;
+}
+.input_box i{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+}
+.input_box i.email,
+.input_box i.password{
+    left: 0;
+    color: #707070;
+}
+.input_box input:focus ~ i.email,
+.input_box input:focus ~ i.hide{
+    color: #7d2ae8;
+}
+.input_box i.hide{
+    right: 0;
+    font-size: 18px;
+    color: #707070;
+    cursor: pointer;
+}
+.login-btn{
+    max-width: 320px;
+    width: 100%;
+    margin-top: 20px;
+    padding: 5px 10px;
+    border: none;
+    background-color: #7d2ae8;
+    color: #fff;
+    border-radius: 5px;
+    transition: all 0.3 ease-out;
+    cursor: pointer;
+}
+.login-btn:hover{
+    transform: scale(1.03);
+    background: #4900a8;
+}
+.option_field{
+    display: grid;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 15px;
+    grid-template-columns: repeat(2 , 1fr);
+    align-items: center;
+    color: #707070;
+}
+.option_field #remebertxt{
+    font-size: 14px;
+    font-weight: 200;
+    margin-left: 6px;
+    margin-bottom: 1px;
+}
+.option_field a{
+    display: flex;
+    color: #7d2ae8;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 300;
+    margin-left: 10%;
+}
+.checkbox label{
+    gap: 18px;
+}
+.option_field a:hover{
+    text-decoration: underline;
+}
+.login_signup{
+    font-size: 13px;
+    font-weight: 200;
+    text-align: center;
+    margin-top: 10px;
+}
+.login_signup a{
+    color: #0046FF;
+    margin-left: 5px;
+    cursor: pointer;
+}
+.login_signup a:hover{
+    text-decoration: underline;
+    color: #012588;
+}
+/* .signup_form{
+    display: none;
+}
+.active{
+    display: block;
+} */
+
+.hide{
+    display: none;
+}
